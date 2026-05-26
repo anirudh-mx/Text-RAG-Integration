@@ -1,0 +1,13 @@
+# Dependencies
+**/node_modules/
+
+# Env files
+**/.env
+**/.env.local
+
+# Frontend build output
+frontend/dist/
+
+# Logs & misc
+*.log
+backend/uploads/

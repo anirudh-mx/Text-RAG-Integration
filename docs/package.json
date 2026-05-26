@@ -1,0 +1,13 @@
+{
+  "name": "text-rag-docs",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Generates the Text RAG Word documentation (.docx)",
+  "type": "module",
+  "scripts": {
+    "build": "node build-docx.mjs"
+  },
+  "dependencies": {
+    "docx": "^9.0.2"
+  }
+}

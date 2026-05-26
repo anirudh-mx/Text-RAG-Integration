@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node *)",
+      "Bash(curl -s -m 60 -F \"files=@./sample.txt\" http://localhost:3000/ingest)",
+      "Bash(curl -s -m 120 -X POST http://localhost:3000/query -H \"Content-Type: application/json\" -d '{\"question\":\"What was Acme Q3 2025 revenue and who is the CEO?\",\"topK\":3}')",
+      "Bash(curl -s -m 10 http://localhost:3000/documents)",
+      "Bash(curl -s -m 10 -X DELETE http://localhost:3000/documents/5)",
+      "Bash(curl -s -m 10 -X POST http://localhost:3000/query -H \"Content-Type: application/json\" -d '{}')",
+      "Bash(curl -s -m 5 -X POST http://localhost:9999/__noop)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(curl -s http://localhost:11434/api/ps)",
+      "Bash(curl -s http://localhost:3000/health)",
+      "Bash(break)",
+      "Bash(curl -s \"http://localhost:3000/chunks?limit=3\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X DELETE http://localhost:3000/chunks/999999999)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X OPTIONS http://localhost:3000/chunks -H \"Origin: http://localhost:5173\" -H \"Access-Control-Request-Method: DELETE\")",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/health)",
+      "Bash(curl -s \"http://localhost:5173/chunks?limit=1\")",
+      "PowerShell(Set-Location \"D:\\\\MERN\\\\Text-RAG\\\\docs\"; node build-docx.mjs; Write-Output \"--- file ---\"; if \\(Test-Path \"Local-Text-RAG-Documentation.docx\"\\) { Get-Item \"Local-Text-RAG-Documentation.docx\" | Select-Object Name, @{n='KB';e={[math]::Round\\($_.Length/1KB,1\\)}}, LastWriteTime } else { Write-Output \"NOT created\" })"
+    ]
+  }
+}

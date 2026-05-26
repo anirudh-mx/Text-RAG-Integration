@@ -1,0 +1,28 @@
+{
+  "name": "text-rag",
+  "version": "1.0.0",
+  "description": "Local text RAG with pgvector + Ollama (gemma3:4b + nomic-embed-text)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "rag",
+    "pgvector",
+    "ollama",
+    "embeddings"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "mammoth": "^1.8.0",
+    "multer": "^2.0.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.12.0"
+  }
+}
